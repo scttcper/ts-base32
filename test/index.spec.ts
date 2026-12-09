@@ -18,7 +18,7 @@ describe('encode', () => {
     test(`should encode w/ padding disabled ${variant} ${input}`, () => {
       const options = { padding: false };
       expect(base32Encode(hexToUint8Array(input), variant as any, options)).toEqual(
-        expected.replace(/=/g, ''),
+        expected.replaceAll('=', ''),
       );
     });
   });
