@@ -1,6 +1,26 @@
 {
-  "extends": "@sindresorhus/tsconfig",
   "compilerOptions": {
-    "outDir": "dist"
+    "outDir": "dist",
+    "declaration": true,
+    "noEmitOnError": true,
+
+    "module": "nodenext",
+    "moduleDetection": "force",
+    "erasableSyntaxOnly": true,
+
+    // Node.js 22+, dom is for the demo
+    "target": "es2024",
+    "lib": ["es2024", "dom"],
+
+    "strict": true,
+    "exactOptionalPropertyTypes": true,
+    "noUncheckedIndexedAccess": true,
+    "noPropertyAccessFromIndexSignature": true,
+    "noImplicitOverride": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "skipLibCheck": true
   }
 }

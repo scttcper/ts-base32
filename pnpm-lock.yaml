@@ -194,9 +194,6 @@ importers:
       '@scure/base':
         specifier: ^2.4.0
         version: 2.4.0
-      '@sindresorhus/tsconfig':
-        specifier: 9.0.0
-        version: 9.0.0
       '@types/node':
         specifier: 26.6.11
         version: 26.6.11
@@ -233,9 +230,6 @@ importers:
       tailwindcss:
         specifier: 4.3.5
         version: 4.3.5
-      typescript:
-        specifier: 7.0.2
-        version: 7.0.2
       vite:
         specifier: 8.4.2
         version: 8.4.2(@types/node@26.6.11)(jiti@2.7.0)
@@ -624,10 +618,6 @@ packages:
 
   '@scure/base@2.4.0':
     resolution: {integrity: sha512-thZ1TuJwFwBblOhgsjDKvvGirBxNp+wSvY/DR6tJBJOTDhdAAcHJ8Vbr2eFnqaxeca4+t0i9KBf+uHYGWwZORg==}
-
-  '@sindresorhus/tsconfig@9.0.0':
-    resolution: {integrity: sha512-mtMvHnPCDoKuZvXKAsNsi7JrgfHOWKAy+a/k6VEAh7mcrNitburEdz/dOPpp4rL7KXfc0buRnEdkKEeZGXWtkg==}
-    engines: {node: '>=22'}
 
   '@tailwindcss/node@4.3.5':
     resolution: {integrity: sha512-yT53FzV4ke0cr/BguDxhWMpm5MJu1O2muzk+tKw6lKHjODAsYArBbWwFbJiaksfzFv1tpkO9QHGzmfs1hJT66g==}
@@ -1388,8 +1378,6 @@ snapshots:
   '@rolldown/pluginutils@1.1.1': {}
 
   '@scure/base@2.4.0': {}
-
-  '@sindresorhus/tsconfig@9.0.0': {}
 
   '@tailwindcss/node@4.3.5':
     dependencies:
